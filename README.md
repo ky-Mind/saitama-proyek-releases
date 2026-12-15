@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Login-Google-4285F4?logo=google&logoColor=white" alt="Login Google">
   <img src="https://img.shields.io/badge/Data-Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 # Saitama Proyek
@@ -34,3 +35,7 @@ Repo ini hanya berisi **berkas unduhan** aplikasinya. Kode sumbernya privat.
 Tanpa pasang aplikasi, kamu juga bisa memakai versi web di <https://saitama-proyek.vercel.app>.
 
 > Bukan saran medis. Kalau ada nyeri tajam, pusing, atau sesak, hentikan latihan dan periksakan diri.
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
